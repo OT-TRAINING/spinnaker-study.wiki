@@ -1,6 +1,10 @@
 
 Base work:
 
+1. Create a new Application with name "Deployment-strategies-<<your-name>>"
+2. Create a pipeline "Service" to Deploy a service which will be used to access the application. 
+   click on "Add stage" and select "Deploy(Manifest)" and add the following manifest
+
 ```
 apiVersion: v1
 kind: Service
@@ -17,7 +21,29 @@ spec:
     appp: nginx
   type: ClusterIP
 ```
+trigger the service pipeline.
 
+3. 
 Deploy the Service
-
-1. 
+```
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  labels:
+    app: nginx
+  name: web
+  namespace: kubedeck
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+        - image: 854771802955.dkr.ecr.us-west-2.amazonaws.com/spinnaker/test-spin
+          name: testnginx
+```
