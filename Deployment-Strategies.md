@@ -1,7 +1,8 @@
 
 Base work:
 
-`apiVersion: v1
+```
+apiVersion: v1
 kind: Service
 metadata:
   labels:
@@ -14,7 +15,8 @@ spec:
       targetPort: 80
   selector:
     appp: nginx
-  type: ClusterIP`
+  type: ClusterIP
+```
 
 Deploy the Service
 
