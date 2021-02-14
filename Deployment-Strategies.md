@@ -25,8 +25,8 @@ spec:
 [[images/3.png]]
 trigger the service pipeline.
 
-3. 
-Deploy the Service
+3. Create a pipeline "Deployment" to Deploy a replica-set of of your required application  
+   click on "Add stage" and select "Deploy(Manifest)" and add the following manifest.
 ```
 apiVersion: apps/v1
 kind: ReplicaSet
