@@ -2,13 +2,14 @@
 
 ## Spinnaker Introduction
 
-<img src=">
+<p align="center"> <img src="https://github.com/OT-TRAINING/spinnaker-study/blob/master/images/1.png"> </p>
 
 <p> Spinnaker is a continuous delivery tool that helps you be intentional about how you ship software by granting visibility & control into your software delivery process. Specifically, Spinnaker is an open source, multicloud, continuous delivery platform </p>
 
 ## Spinnaker Pipelines
 <p> Delivering an application with Spinnaker requires a pipeline. This pipeline can be reused and iterated on as your needs change. </p>
 
+<p align="center"> <img src="https://github.com/OT-TRAINING/spinnaker-study/blob/master/images/2.png"> </p>
 
 ## Spinnaker Deployment Strategies
 <p> To automate deployments and get code to production faster.Spinnaker supports several deployment strategies: Blue/Green, Rolling Blue/Green, Highlander, and Canary. </p>
