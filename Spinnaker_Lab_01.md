@@ -28,3 +28,18 @@ As shown below,
 
 <p align="center"> <img src="https://github.com/OT-TRAINING/spinnaker-study/blob/master/images/4.png"> </p>
 
+## Setting up a Spinnaker Application
+
+* Open Spinnaker at address at http://spinnaker.mygurukulam.org, this is not secure so don’t place any personal information:
+
+* Once there create an Application with the name: <your-team-name>-microservice
+
+* Add an email
+
+* In Repo Type add github
+
+* In Description, add a description of your choosing
+
+* Create an instance port of 80
+
+In the next lab, we will create pipeline for the application created.
