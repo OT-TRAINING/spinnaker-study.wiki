@@ -22,3 +22,9 @@ Here we will be :
 
 * Change SCM to Git, and enter your repository URL that you cloned for your team.
 
+As shown below,
+
+<p align="center"> <img src="https://github.com/OT-TRAINING/spinnaker-study/blob/master/images/3.png"> </p>
+
+<p align="center"> <img src="https://github.com/OT-TRAINING/spinnaker-study/blob/master/images/4.png"> </p>
+
