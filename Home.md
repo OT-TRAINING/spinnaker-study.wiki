@@ -2,7 +2,7 @@
 
 ## Spinnaker Introduction
 
-<>
+<img src=">
 
 <p> Spinnaker is a continuous delivery tool that helps you be intentional about how you ship software by granting visibility & control into your software delivery process. Specifically, Spinnaker is an open source, multicloud, continuous delivery platform </p>
 
