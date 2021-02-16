@@ -94,7 +94,6 @@ spec:
 
 > In the Image field, select your image
 
-[[images/4.png]]
 
 Trigger the pipeline with image tag one.
 and check the infrastructure-Clusters section. you will find a Replicaset web-v000 deployed over there. 
@@ -111,6 +110,9 @@ and check the infrastructure-Clusters section. you will find a Replicaset web-v0
 
 > select "red-black" as Strategy
 
+[[images/4.png]]
+
+
 
 5.b configure manual judgement stage
 > Select the Deploy (Manifest) stage
@@ -122,6 +124,9 @@ and check the infrastructure-Clusters section. you will find a Replicaset web-v0
 > Add some descriptions in the Instructions field
 
 > add "rollback" and "continue" in option field of "Judgment Inputs"
+
+[[images/5.png]]
+
 
 
 5.c configure roll-back stage
@@ -140,6 +145,11 @@ and check the infrastructure-Clusters section. you will find a Replicaset web-v0
 > in Execution Options , add ${#judgment('Manual Judgment').equals('rollback')} as "Conditional on Expression"
 
 
+[[images/6.png]]
+
+[[images/7.png]]
+
+
 5.d configure "continue" stage
 > Select the Manual judgement stage
 
@@ -156,4 +166,8 @@ and check the infrastructure-Clusters section. you will find a Replicaset web-v0
 > in Execution Options , add ${#judgment('Manual Judgment').equals('continue')} as "Conditional on Expression"
 
 
+[[images/8.png]]
 
+[[images/9.png]]
+
+[[images/10.png]]
