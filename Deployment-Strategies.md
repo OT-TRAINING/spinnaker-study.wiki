@@ -1,7 +1,7 @@
 
 Base work:
 
-1. Create a new Application with name "Deployment-strategies-<<your-name>>"
+1. Create a new Application with name "Deployment-strategies-TEAM-NAME"
 [[images/1.png]]
 2. Create a pipeline "Service" to Deploy a service which will be used to access the application. 
    click on "Add stage" and select "Deploy(Manifest)" and add the following manifest
