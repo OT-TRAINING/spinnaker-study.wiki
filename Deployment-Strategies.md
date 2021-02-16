@@ -98,7 +98,7 @@ spec:
 
 
 Trigger the pipeline with image tag one.
-and check the infrastructure-Clusters section. you will find a Replicaset web-v000 deployed over there. 
+and check the infrastructure-Clusters section. you will find a Replicaset v000 deployed over there. 
 
 5. Implement red-black Deployment Strategy
 
@@ -173,3 +173,30 @@ and check the infrastructure-Clusters section. you will find a Replicaset web-v0
 [[images/9.png]]
 
 [[images/10.png]]
+
+
+6. before starting the pipeline check the infrastructure/cluster section. there will be one replicaset with version v000 which was deployed in step 4.
+
+[[images/11.png]]
+
+
+6.a "Continue" scenario
+start the execution of the "red-black deployment" pipeline and select "continue" in the drop down.
+
+[[images/12.png]]
+
+check the infrastructure/cluster section again. This time there will be only 1 replicaset v001. which means spinnaker has deleted v000.
+
+[[images/13.png]]
+
+6.b "roll back" scenario
+start the execution of the "red-black deployment" pipeline again and select "rollback" in the drop down.
+
+[[images/14.png]]
+
+check the infrastructure/cluster section again. This time there will be 2 replicaset v001 and v002 and v001 will be disabled.
+
+
+[[images/15.png]]
+
+[[images/16.png]]
