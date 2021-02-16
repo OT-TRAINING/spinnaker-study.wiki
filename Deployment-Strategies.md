@@ -41,7 +41,9 @@ spec:
     source: demo
 
 ```
+
 [[images/3.png]]
+
 trigger the service pipeline.
 
 3. Create a pipeline "red-black Deployment" to Deploy a replica-set of your required application  
