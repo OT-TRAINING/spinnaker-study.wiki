@@ -72,10 +72,62 @@ After making the updates you are good to push your code back to your repository.
 
 Now you should inside the Application that you have created.
 
-![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/6.png)
 
-![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/7.png)
 
-![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/8.png)
 
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/9.png)
 
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/10.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/11.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/12.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/13.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/14.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/15.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/16.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/17.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/18.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/19.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/20.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/21.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/22.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/23.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/24.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/25.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/26.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/27.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/28.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/29.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/30.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/31.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/32.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/33.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/34.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/35.png)
