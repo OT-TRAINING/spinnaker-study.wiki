@@ -20,6 +20,21 @@ Now we need to make updates on the all the files present under `manifests` direc
 
 After making the updates you are good to push your code back to your repository.
 
-## Now 
+## Now we are good to start with our Lab.
 
-Now Let's start with Jenkins where we
+### Setting up a Jenkins job
+
+   1. Open [Jenkins](http://jenkins.mygurukulam.org:8080) and login with the `username: spinnaker` and `password: timeisluxury`
+
+   2. Click on New Item, and a `Pipeline Job` in Jenkins
+
+   3. Name your job `<YOUR-TEAM-NAME>-microservice`, and click Ok
+
+   4. Under `Build Triggers`, select `Poll SCM`, and in the text area enter `* * * * *`.
+
+   5. Under Pipeline, change Definition to `Pipeline Script from SCM`.
+
+   6. Change SCM to `Git`, and enter your repository URL that you cloned for your team i.e. [Spinnaker-Study](https://github.com/OT-TRAINING/spinnaker-study.git) repository
+
+
+### Setting up a Spinnaker Application
