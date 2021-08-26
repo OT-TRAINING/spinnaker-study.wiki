@@ -83,10 +83,39 @@ Now you should inside the Application that you have created.
    2. Under Pipeline Name, name it "ToStaging"
 
 
-
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/8.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/9.png)
+
+#### Github Expected Artifact
+
+   We will require two artifacts:
+
+   1. The Deployment yaml from Github
+
+   2. The Docker Container from ECR
+
+
+#### Setting up the Github Expected Artifact
+
+    In Configuration under the Expect Artifacts section, click on `Add Artifact`
+
+    In Account field, choose `your github account`
+
+    In File Path, enter `manifests/deploy-microservice.yml`, remember where you saw this entry
+
+    In Display Name, enter 'deploy-microservice.yml'
+
+    Check Use `Default Artifact`
+
+    Select your determined `github account`
+
+    Enter in your content url and keep in mind this is a different kind of url: https://api.github.com/repos/$ORG/$REPO/contents/$FILEPATH
+
+     **For Example: https://api.github.com/repos/mehulsharma2010/spinnaker-study/contents/manifests/deploy-microservice.yml**
+
+    In `Commit/Branch` enter `master`
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/10.png)
 
