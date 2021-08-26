@@ -168,6 +168,25 @@ Now you should inside the Application that you have created.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/18.png)
 
+Now we can `SAVE` the changes.
+
+### Adding a Deploy Stage
+
+   1. In your pipeline, click on the `Add Stage` button
+
+   2. In the Type field, select `Deploy (Manifest)`
+
+   3. This will present some new sections and fields
+
+   4. Go to the `Deploy (Manifest)` Configuration and Basic Settings section, in Account select `eks-stage`
+
+   5. In the Manifest Configuration section, and for the Manifest Source, select `Artifact`
+
+   6. In the Manifest Artifact select your `deploy-microservice.yaml` file
+
+   7. In the Required Artifacts to Bind select your `container artifact` binding
+
+
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/19.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/20.png)
