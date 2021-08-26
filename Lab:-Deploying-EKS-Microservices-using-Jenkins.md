@@ -89,11 +89,11 @@ Now you should inside the Application that you have created.
 
 #### Github Expected Artifact
 
-   We will require two artifacts:
+ We will require two artifacts:
 
-   1. The Deployment yaml from Github
+    - The Deployment yaml from Github
 
-   2. The Docker Container from ECR
+    - The Docker Container from ECR
 
 
 #### Setting up the Github Expected Artifact
@@ -122,6 +122,17 @@ Now you should inside the Application that you have created.
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/11.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/12.png)
+
+#### Docker Registry Artifact
+
+    In Configuration under the Add Artifacts section, click on `Add Artifact`
+
+    In Account, choose `Docker Registry` Account
+
+    In Docker Image, add 702037529261.dkr.ecr.us-west-2.amazonaws.com/ followed by `<YOUR-TEAM-NAME>-microservice` name. This will typically    be your project name followed by microservice, ask the instructor to show what is on the ECR, or have them show you.
+
+    In `Display Name`, enter `'<YOUR-TEAM-NAME>-microservice'`.
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/13.png)
 
