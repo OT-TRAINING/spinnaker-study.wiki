@@ -39,6 +39,13 @@ After making the updates you are good to push your code back to your repository.
    7. Save and Build the Job and see if your docker image is getting push to ECR or not.
 
 
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
+
+
 ### Setting up a Spinnaker Application
 
    1. Open [Spinnaker](http://spinnaker.mygurukulam.org), this is not secure so don’t place any personal information.
