@@ -20,7 +20,7 @@ Now we need to make updates on the all the files present under `manifests` direc
 
 After making the updates you are good to push your code back to your repository.
 
-## Now we are good to start with our Lab.
+## Lab Solution
 
 ### Setting up a Jenkins job
 
@@ -36,5 +36,29 @@ After making the updates you are good to push your code back to your repository.
 
    6. Change SCM to `Git`, and enter your repository URL that you cloned for your team i.e. [Spinnaker-Study](https://github.com/OT-TRAINING/spinnaker-study.git) repository
 
+   7. Save and Build the Job and see if your docker image is getting push to ECR or not.
+
 
 ### Setting up a Spinnaker Application
+
+   1. Open [Spinnaker](http://spinnaker.mygurukulam.org), this is not secure so don’t place any personal information.
+
+   2. Once there create an Application with the `name`: `<YOUR-TEAM-NAME>-microservice`
+
+   3. Add `your email` as `Owner Email` 
+
+   4. In `Repo Type`, Choose `github`.
+
+   5. In `Repo Project`, Enter `Forked Repo Link`.
+
+   6. In `Repo Name`, Enter `Name of your repositoey`.
+
+   7. In `Cloud Providers`, Choose `KUBERNETES`.
+
+   8. Create an instance port of 80
+
+   9. Click on `Create` to create the Application
+
+Now you should inside the Application that you have created.
+
+
