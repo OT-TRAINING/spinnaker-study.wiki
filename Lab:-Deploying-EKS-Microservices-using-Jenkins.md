@@ -246,8 +246,51 @@ If Pipline completes successfully then you can go to the `Infrastructure` sectio
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/32.png)
 
+### Production Trigger
+
+   1. In the new Pipeline Configuration, go to `Automatic Triggers`
+
+   2. In the Type field select `Pipeline`
+
+   3. In the Application field select `your Application name` (e.g. mehul-microservice)
+
+   4. In the Pipeline field select `toStaging`, which was the pipeline that was created
+
+   5. In the Pipeline Status select `Successful`
+
+   6. For Artifact Constraints add `deploy-microservice.yml` and `<YOUR-TEAM-NAME>-microservice`
+
+
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/33.png)
+
+### Adding a Deploy to Prod Stage
+
+   1. In your pipeline, click on the `Add Stage` button
+
+   2. In the Type field, select `Deploy (Manifest)`
+
+   3. This will present some new sections and fields
+
+   4. Go to the `Deploy (Manifest)` Configuration and Basic Settings section, in Account select `eks-prod`
+
+   5. In the Manifest Configuration section, and for the Manifest Source, select `Artifact`
+
+   6. In the Manifest Artifact select your `deploy-microservice.yml` file
+
+   7. In the Required Artifacts to Bind select `your container artifact binding`
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/34.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/35.png)
+
+
+## Put it all in motion
+
+   - Make a change in your repository
+
+   - Commit and Push
+
+   - Ensure that your pipeline works!
+
+# Thank You
