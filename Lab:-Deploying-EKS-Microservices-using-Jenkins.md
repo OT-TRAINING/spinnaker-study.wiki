@@ -98,23 +98,23 @@ Now you should inside the Application that you have created.
 
 #### Setting up the Github Expected Artifact
 
-    In Configuration under the Expect Artifacts section, click on `Add Artifact`
+   1. In Configuration under the Expect Artifacts section, click on `Add Artifact`
 
-    In Account field, choose `your github account`
+   2. In Account field, choose `your github account`
 
-    In File Path, enter `manifests/deploy-microservice.yml`, remember where you saw this entry
+   3. In File Path, enter `manifests/deploy-microservice.yml`, remember where you saw this entry
 
-    In Display Name, enter 'deploy-microservice.yml'
+   4. In Display Name, enter 'deploy-microservice.yml'
 
-    Check Use `Default Artifact`
+   5. Check Use `Default Artifact`
 
-    Select your determined `github account`
+   6. Select your determined `github account`
 
-    Enter in your content url and keep in mind this is a different kind of url: https://api.github.com/repos/$ORG/$REPO/contents/$FILEPATH
+   7. Enter in your content url and keep in mind this is a different kind of url: https://api.github.com/repos/$ORG/$REPO/contents/$FILEPATH
 
      **For Example: https://api.github.com/repos/mehulsharma2010/spinnaker-study/contents/manifests/deploy-microservice.yml**
 
-    In `Commit/Branch` enter `master`
+   8. In `Commit/Branch` enter `master`
 
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/10.png)
@@ -125,13 +125,13 @@ Now you should inside the Application that you have created.
 
 #### Docker Registry Artifact
 
-    In Configuration under the Add Artifacts section, click on `Add Artifact`
+   1. In Configuration under the Add Artifacts section, click on `Add Artifact`
 
-    In Account, choose `Docker Registry` Account
+   2. In Account, choose `Docker Registry` Account
 
-    In Docker Image, add 702037529261.dkr.ecr.us-west-2.amazonaws.com/ followed by `<YOUR-TEAM-NAME>-microservice` name. This will typically    be your project name followed by microservice, ask the instructor to show what is on the ECR, or have them show you.
+   3. In Docker Image, add 702037529261.dkr.ecr.us-west-2.amazonaws.com/ followed by `<YOUR-TEAM-NAME>-microservice` name. This will typically    be your project name followed by microservice, ask the instructor to show what is on the ECR, or have them show you.
 
-    In `Display Name`, enter `'<YOUR-TEAM-NAME>-microservice'`.
+   4. In `Display Name`, enter `'<YOUR-TEAM-NAME>-microservice'`.
 
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/13.png)
@@ -140,18 +140,29 @@ Now you should inside the Application that you have created.
 
 ### Adding a Docker Registry Container Trigger
 
-    In Automated Triggers section, click `Add Trigger`
+   1. In Automated Triggers section, click `Add Trigger`
 
-    In the Type drop-down field, select `Docker Registry`
+   2. In the Type drop-down field, select `Docker Registry`
 
-    In the Registry Name field, select `my-ecr-registry`
+   3. In the Registry Name field, select `my-ecr-registry`
 
-    In the Image field, select your image.
+   4. In the Image field, select your image.
 
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/15.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/16.png)
+
+### Adding a Notification
+
+   1. In the Notifications Section, click Add Notification Preference, this will produce a dialog box
+
+   2. In the Notify Via, select `Email`
+
+   3. In the Email Address, enter `your email address`
+
+   4. Select `all the boxes` for all notification
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/17.png)
 
