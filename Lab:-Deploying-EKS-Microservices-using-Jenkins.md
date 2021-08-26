@@ -193,11 +193,24 @@ Now we can `SAVE` the changes.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/21.png)
 
+### Deploying to Staging
+
+   1. Click on the pipelines icon.
+
+   2. Click on Start Manual Execution
+
+   3. Check Results
+
+   4. If it doesn’t work, check configurations
+
+
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/22.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/23.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/24.png)
+
+If Pipline completes successfully then you can go to the `Infrastructure` section and explore what is happening there.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/25.png)
 
@@ -205,9 +218,27 @@ Now we can `SAVE` the changes.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/27.png)
 
+### Deploying to Production
+
+### Creating a Pipeline
+
+   1. Click on Pipelines, and click on "Configure a new pipeline"
+
+   2. Under Pipeline Name, name it "ToProd"
+
+
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/28.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/29.png)
+
+### Production Artifacts
+
+   1. Declare the two artifacts that you expect from the previous pipeline
+
+       a. One would be the `Github` reference to your kubernetes yml file
+
+       b. The other would be a reference to your Docker artifact
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/30.png)
 
