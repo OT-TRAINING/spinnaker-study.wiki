@@ -20,9 +20,9 @@ Now we need to make updates on the all the files present under `manifests` direc
 
 After making the updates you are good to push your code back to your repository.
 
-## Lab Solution
+# Lab Solution
 
-### Setting up a Jenkins job
+## Setting up a Jenkins job
 
    1. Open [Jenkins](http://jenkins.mygurukulam.org:8080) and login with the `username: spinnaker` and `password: timeisluxury`
 
@@ -50,7 +50,7 @@ After making the updates you are good to push your code back to your repository.
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
 
 
-### Setting up a Spinnaker Application
+## Setting up a Spinnaker Application
 
    1. Open [Spinnaker](http://spinnaker.mygurukulam.org), this is not secure so don’t place any personal information.
 
@@ -75,6 +75,14 @@ Now you should inside the Application that you have created.
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/6.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/7.png)
+
+### Creating a Pipeline
+
+   1. Click on Pipelines, and click on "Configure a new pipeline"
+
+   2. Under Pipeline Name, name it "ToStaging"
+
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/8.png)
 
