@@ -41,9 +41,13 @@ After making the updates you are good to push your code back to your repository.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
 
-![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/2.png)
 
-![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/1.png)
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/3.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/4.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
 
 
 ### Setting up a Spinnaker Application
