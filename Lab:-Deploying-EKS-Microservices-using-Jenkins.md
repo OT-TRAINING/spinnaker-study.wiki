@@ -76,7 +76,7 @@ Now you should inside the Application that you have created.
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/7.png)
 
-### Creating a Pipeline
+## Creating a Pipeline
 
    1. Click on Pipelines, and click on "Configure a new pipeline"
 
@@ -137,6 +137,17 @@ Now you should inside the Application that you have created.
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/13.png)
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/14.png)
+
+### Adding a Docker Registry Container Trigger
+
+    In Automated Triggers section, click `Add Trigger`
+
+    In the Type drop-down field, select `Docker Registry`
+
+    In the Registry Name field, select `my-ecr-registry`
+
+    In the Image field, select your image.
+
 
 ![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/15.png)
 
