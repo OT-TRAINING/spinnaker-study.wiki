@@ -72,4 +72,10 @@ After making the updates you are good to push your code back to your repository.
 
 Now you should inside the Application that you have created.
 
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+
+![](https://github.com/OT-TRAINING/spinnaker-study/blob/mehul/wikiImages/5.png)
+
 
