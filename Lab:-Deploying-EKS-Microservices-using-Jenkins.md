@@ -125,7 +125,7 @@ Now you should inside the Application that you have created.
 
 #### Docker Registry Artifact
 
-   1. In Configuration under the Add Artifacts section, click on `Add Artifact`
+   1. In Configuration under the Add Artifacts section, Again click on `Add Artifact`
 
    2. In Account, choose `Docker Registry` Account
 
